@@ -17,11 +17,13 @@ composer require susina/utils
 
 ## Usage
 
-The library offers 3 classes:
+The library offers 5 classes:
 
 - `Susina\Utils\StringUtils`: containing some useful (static) functions.
 - `Susina\Utils\File`: a class extending the standard [SplFileinfo](https://www.php.net/manual/en/class.splfileinfo.php), supporting relative paths and easy read-write-append contents.
 - `Susina\Utils\Inflector\SimpleInflector`: a class to pluralize/singularize words.
+- `Susina\Utils\TemplateEngine\LatteExtension`: an extension for [Latte](https://latte.nette.org/) template engine offering the `StringUtils` functions like template filters.
+- `Susina\Utila\TemplateEngine\TwigExtension`: an extension for [Twig](https://twig.symfony.com/) template engine offering the `StringUtils` functions like template filters.
 
 For a detailed description and examples, please see the [documentation site](https://susina.github.io/utils).
 
