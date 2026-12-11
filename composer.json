@@ -19,7 +19,9 @@
     "ext-mbstring": "*"
   },
   "require-dev": {
-    "mikey179/vfsstream": "^1.6"
+    "mikey179/vfsstream": "^1.6",
+    "latte/latte": "^3.1",
+    "twig/twig": "^3.31"
   },
   "scripts": {
     "analytics": "php tools/phpstan analyze",
